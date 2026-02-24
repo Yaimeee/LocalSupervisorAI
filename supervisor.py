@@ -41,7 +41,8 @@ def main():
 
     if not any(WORKSPACE.iterdir()):
         print("No input files found in ./workspace.")
-        print("Put something like nmap.txt or auth.log into ./workspace and re-run.")
+        print("Put exported Microsoft 365 evidence files into ./workspace and re-run.")
+        print("See: ./M365_CONNECTION_GUIDE.md")
         sys.exit(1)
 
     # Load prompts
